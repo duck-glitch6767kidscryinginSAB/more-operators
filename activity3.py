@@ -1,0 +1,13 @@
+height = float(input('enter your height in centimeters:'))
+weight = float(input('enter your weight in kg:'))
+BMI = weight/(height/100)**2
+print('your BMI is:', BMI)
+
+if BMI <= 18.4:
+    print('you are underweight, SMALL BAC LOL')
+elif BMI <= 24.9:
+    print('ur average')
+elif BMI <= 29.9:
+    print('FATTY LOL')
+else:
+    print('LOL UR OBESE LOLOLOLOLOLOLOL HAHAHAHAHAHAHAHAHAHAHAHA')
